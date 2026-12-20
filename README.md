@@ -1,7 +1,7 @@
 # CLEP - China's Lunar Exploration Pack
 Developed by: [SRPN](https://srpn.top/)
 
-Current Version: v0.4.1
+Current Version: v0.8.0
 
 Compatible KSP Version: 1.12.x
 
@@ -47,8 +47,6 @@ Install these mods to get a more realistic and stable gaming experience:
 
 •	[KCAP](https://github.com/Industrial-Pigeon-and-Magic/KerwisChineseAerospacePack) Full Series
 
-•	[KIU](https://github.com/Armo00/KIU-Pack) Full Series Mods
-
 ## Join [SRPN](https://srpn.top/) Team
 …………The [SRPN](https://srpn.top/) Team is always recruiting new members who are interested in KSP mod production and deep-space exploration content development. We welcome all players to join our team to participate in the production, optimization and internal testing of CLEP and other deep-space exploration mods. Whether you are a beginner or an experienced modder, you are welcome to communicate and create together with us.
 ## Known Bugs & Instructions
@@ -59,7 +57,7 @@ To solve common animation bugs, we have added a Fix Bug button in the mod. Playe
 ## License & Credits
 …………This CLEP mod is released under the CC BY-SA 4.0 License. All players are free to use, modify and redistribute it under the terms of the open-source license.
 
-…………Some texture resources and waterfall effect templates used in this mod are referenced and adapted from the [Kerwis Chinese Aerospace Pack](https://github.com/Industrial-Pigeon-and-Magic/KerwisChineseAerospacePack) and the [KIU](https://github.com/Armo00/KIU-Pack) Mod Series. We sincerely thank the original authors for their excellent open-source works.
+…………Some texture resources and waterfall effect templates used in this mod are referenced and adapted from the [Kerwis Chinese Aerospace Pack](https://github.com/Industrial-Pigeon-and-Magic/KerwisChineseAerospacePack)  Mod Series. We sincerely thank the original authors for their excellent open-source works.
 ### Enjoy authentic Chinese lunar exploration missions in KSP! 🚀
 ## Authors：
 ### Director: 
